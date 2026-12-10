@@ -1,39 +1,60 @@
-# Dzmitry Zubakin
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="Dzmitry Zubakin. Senior Product Engineer, Munich, Germany" width="100%">
+</picture>
 
-Senior Product Engineer in Munich, now at Tools for Humanity.
-6+ years across web, mobile, backend and AWS.
+I build the parts of a product that have to survive real use: interrupted setups,
+integrations that fail halfway, edits made as the connection drops. 6+ years across
+web, mobile, backend and AWS, now at **Tools for Humanity**.
 
-I build the parts of a product that have to survive real use: interrupted
-setups, integrations that fail halfway, edits made as the connection drops.
+[zubakin.dev](https://zubakin.dev) · [LinkedIn](https://www.linkedin.com/in/dzmitry-zubakin/) · [CV](https://zubakin.dev/Dzmitry_Zubakin_CV.pdf)
 
-## Now
+## At work
 
-- **Tools for Humanity** — web and mobile apps for ordering, setting up and
-  updating devices, on GraphQL and AWS serverless. Server-driven UI, BFF APIs,
-  on-call.
-- **Dumka** (alpha) — a real-time whiteboard for one-to-one lessons, built on
-  Cloudflare Workers and Durable Objects with Excalidraw as the drawing engine.
-  [How it's built](https://zubakin.dev/work/dumka) · [App](https://dumka-board.app)
+Web and mobile apps for ordering, setting up and updating devices, on GraphQL and
+AWS serverless. Server-driven UI, backend-for-frontend APIs, on-call. I take a
+feature from the data model to on-call.
+
+## Building now
+
+<table>
+  <tr>
+    <td width="46%">
+      <a href="https://zubakin.dev/work/dumka"><img src="https://zubakin.dev/projects/dumka/lesson-board.jpg" alt="A lesson board in Dumka"></a>
+    </td>
+    <td>
+      <b>Dumka</b> (alpha): a real-time whiteboard for one-to-one lessons, on
+      Cloudflare Workers and Durable Objects with Excalidraw as the drawing engine.
+      <br><br>
+      Saved means stored. A dropped connection loses nothing. Access follows the board.
+      <br><br>
+      <a href="https://zubakin.dev/work/dumka">How it's built</a> ·
+      <a href="https://dumka-board.app">Open app</a>
+    </td>
+  </tr>
+</table>
 
 ## Selected results
 
-- Key-page LCP from ~5.5s to ~2.1s:
-  [performance case](https://zubakin.dev/work/performance)
-- Monorepo lint in CI from 5 min 42 s to 2 min 10 s (ESLint to Oxlint)
-
-## How I work with AI agents
-
-Agents work inside a harness I maintain: written repository rules, lint and type
-gates, and separate roles for planning, execution, review and visual testing.
-I decide the design, read the diff and try the real flow myself.
+| What | Before | After |
+| --- | --- | --- |
+| Key-page LCP ([case](https://zubakin.dev/work/performance)) | ~5.5 s | ~2.1 s |
+| Monorepo lint in CI (ESLint to Oxlint) | 5 min 42 s | 2 min 10 s |
+| Local component tests, median, controlled benchmark | 94 s | 33 s |
 
 ## Stack
 
-**Work:** TypeScript, React, React Native, Next.js, Node.js, GraphQL, PostgreSQL, AWS
-**Dumka:** TanStack Start, Hono, Cloudflare Workers, Durable Objects, D1, R2
-**Quality:** Vitest, Playwright, Storybook, Oxlint, GitHub Actions, Datadog, PostHog
+**At work:** TypeScript · React · React Native · Next.js · Node.js · GraphQL · PostgreSQL · AWS  
+**On Dumka:** TanStack Start · Hono · Cloudflare Workers · Durable Objects · D1 · R2  
+**Quality:** Vitest · Playwright · Storybook · Oxlint · GitHub Actions · Datadog · PostHog
 
-Most of my code lives in private repositories. The write-ups are on
-[zubakin.dev](https://zubakin.dev).
+<details>
+<summary><b>How I work with AI agents</b></summary>
+<br>
+Agents work inside a harness I maintain: written repository rules, lint and type
+gates, and separate roles for planning, execution, review and visual testing.
+I decide the design, read the diff and try the real flow myself.
+</details>
 
-[Site](https://zubakin.dev) · [LinkedIn](https://www.linkedin.com/in/dzmitry-zubakin/) · [CV](https://zubakin.dev/Dzmitry_Zubakin_CV.pdf)
+<sub>Most of my code lives in private repositories. The write-ups are on
+<a href="https://zubakin.dev">zubakin.dev</a>.</sub>
