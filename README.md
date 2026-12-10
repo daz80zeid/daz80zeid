@@ -17,7 +17,7 @@ Native, and enterprise controls for verification policies and access. I also wor
 on the engineering side of delivery: test migration, CI that selects suites by
 what changed, and faster linting.
 
-Since 2023 my scope grew from operator-facing UI to end-to-end workflows, device
+Since 2020 my scope grew from operator-facing UI to end-to-end workflows, device
 operations APIs, and shared services and CI across products.
 
 ## Selected results
