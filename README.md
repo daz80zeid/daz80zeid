@@ -11,9 +11,23 @@ web, mobile, backend and AWS, now at **Tools for Humanity**.
 
 ## At work
 
-Web and mobile apps for ordering, setting up and updating devices, on GraphQL and
-AWS serverless. Server-driven UI, backend-for-frontend APIs, on-call. I take a
-feature from the data model to on-call.
+I build the software around a device that operators order, set up and keep
+running: self-service scheduling, device setup and updates on web and React
+Native, and enterprise controls for verification policies and access. I also work
+on the engineering side of delivery: test migration, CI that selects suites by
+what changed, and faster linting.
+
+Since 2023 my scope grew from operator-facing UI to end-to-end workflows, device
+operations APIs, and shared services and CI across products.
+
+## Selected results
+
+| What | Before | After |
+| --- | --- | --- |
+| Key-page LCP ([case](https://zubakin.dev/work/performance)) | ~5.5 s | ~2.1 s |
+| CI wall time, compared runs | 17 min 52 s | 12 min 34 s |
+| Monorepo lint in CI (ESLint to Oxlint) | 5 min 42 s | 2 min 10 s |
+| Local component tests, median, controlled benchmark | 94 s | 33 s |
 
 ## Building now
 
@@ -34,27 +48,18 @@ feature from the data model to on-call.
   </tr>
 </table>
 
-## Selected results
+## How I work with AI agents
 
-| What | Before | After |
-| --- | --- | --- |
-| Key-page LCP ([case](https://zubakin.dev/work/performance)) | ~5.5 s | ~2.1 s |
-| Monorepo lint in CI (ESLint to Oxlint) | 5 min 42 s | 2 min 10 s |
-| Local component tests, median, controlled benchmark | 94 s | 33 s |
+Agents work inside a harness I maintain: written repository rules, lint and type
+gates, and separate roles for planning, execution, review and visual testing.
+I decide the design, read the diff and try the real flow myself.
+[More on zubakin.dev](https://zubakin.dev/#ai)
 
 ## Stack
 
 **At work:** TypeScript · React · React Native · Next.js · Node.js · GraphQL · PostgreSQL · AWS  
 **On Dumka:** TanStack Start · Hono · Cloudflare Workers · Durable Objects · D1 · R2  
 **Quality:** Vitest · Playwright · Storybook · Oxlint · GitHub Actions · Datadog · PostHog
-
-<details>
-<summary><b>How I work with AI agents</b></summary>
-<br>
-Agents work inside a harness I maintain: written repository rules, lint and type
-gates, and separate roles for planning, execution, review and visual testing.
-I decide the design, read the diff and try the real flow myself.
-</details>
 
 <sub>Most of my code lives in private repositories. The write-ups are on
 <a href="https://zubakin.dev">zubakin.dev</a>.</sub>
