@@ -20,7 +20,6 @@ setups, integrations that fail halfway, edits made as the connection drops.
 - Key-page LCP from ~5.5s to ~2.1s:
   [performance case](https://zubakin.dev/work/performance)
 - Monorepo lint in CI from 5 min 42 s to 2 min 10 s (ESLint to Oxlint)
-- Median local component-test runtime from 94s to 33s (controlled benchmark)
 
 ## How I work with AI agents
 
